@@ -1,0 +1,66 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Игра — Лабиринт (JS/HTML/CSS)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <h1>Лабиринт — сгенерируй и пройди</h1>
+      </div>
+      <div class="controls">
+        <label class="small">Размер:</label>
+        <select id="sizeSelect">
+          <option value="10">10×10</option>
+          <option value="15" selected>15×15</option>
+          <option value="20">20×20</option>
+        </select>
+        <label class="small">Клетка(px):</label>
+        <input id="cellInput" type="number" min="12" max="48" value="28" />
+        <button id="regenBtn">Сгенерировать</button>
+        <button id="solveBtn" class="ghost">Показать путь</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="canvas-wrap">
+        <canvas id="mazeCanvas" width="640" height="640" tabindex="0"></canvas>
+      </div>
+      <div class="sidebar">
+        <div class="stat"><strong>Управление</strong>
+            <div class="hint">
+                &#8592; двигаться влево<br>&#8594; двигаться вправо<br>&#8593; 
+                двигаться вверх<br>&#8595; двигаться вниз
+            </div>
+        </div>
+        <div class="stat"><strong>Статистика</strong>
+          <div>Ходы: <span id="moves">0</span></div>
+          <div>Время: <span id="time">00:00</span></div>
+        </div>
+        <div class="stat"><strong>Цель</strong>
+          <div class="hint">Дойти от верхнего левого угла до нижнего правого.</div>
+        </div>
+        <div style="margin-top:10px">
+          <button id="resetBtn" class="ghost">Сбросить позицию</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Модальное окно победы -->
+  <div id="winModal">
+    <div class="modal-content">
+      <div id="winText">Поздравляем! Лабиринт пройден!</div>
+      <button id="closeModal">Закрыть</button>
+    </div>
+  </div>
+
+  <script src="maze.js"></script>
+  <script src="controls.js"></script>
+</body>
+</html>

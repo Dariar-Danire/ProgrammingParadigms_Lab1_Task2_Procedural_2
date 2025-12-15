@@ -1,0 +1,133 @@
+html, body { 
+  margin: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #FFE7D1;
+  color: #4A3B2F;
+}
+
+.app {
+  width: min(1100px, 95vw);
+  padding: 18px;
+  border-radius: 12px;
+  background: #FFEFE0;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 20px;
+  color: #4A3B2F;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+select, input {
+  background: #FFFAF3;
+  border: 1px solid #D2B49C;
+  color: #4A3B2F;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+button {
+  background: #FF9C6B;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #FFFFFF;
+}
+
+button.ghost {
+  background: transparent; /* прозрачный */
+  border: 1px solid #D2B49C;
+  color: #4A3B2F;
+}
+
+main {
+  display: flex;
+  gap: 12px;
+}
+
+.canvas-wrap {
+  background: #FFEFE0;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 6px rgba(0,0,0,0.1);
+}
+
+canvas {
+  background: #FFF2E6;
+  border-radius: 6px;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+  width: 240px;
+}
+
+.stat {
+  background: #FFF6EC;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+/* Модальное окно победы */
+#winModal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.3);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#winModal .modal-content {
+  background: #FFEFE0;
+  color: #4A3B2F;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+#winModal button {
+  margin-top: 12px;
+  background: #FF9C6B;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#solveBtn {
+    color: #4A3B2F;
+}
+
+#resetBtn {
+    color: #4A3B2F;
+}
